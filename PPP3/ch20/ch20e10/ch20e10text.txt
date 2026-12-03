@@ -1,0 +1,11 @@
+The quick brown fox
+jumps over the lazy dog.
+The quick brown fox
+C++ is a compiled language.
+Hello, world!
+jumps over the lazy dog.
+This is a completely unique line.
+Hello, world!
+Programming is fun.
+The quick brown fox
+C++ is a compiled language.

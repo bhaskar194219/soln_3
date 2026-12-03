@@ -1,0 +1,68 @@
+Bruce Wayne
+1007 Mountain Drive, Gotham
+2026-08-20
+1
+Batarang 15.99 5
+
+
+Kevin Bacon
+1100 Kiwi Street, Tremors
+2026-08-11
+1
+Bluetooth_Speaker 60 1
+
+
+Laura Croft
+1200 Lemon Blvd, Tomb Raider
+2026-08-12
+2
+Graphics_Card 450 1
+Thermal_Paste 8.99 2
+
+
+Penny Lane
+1600 Papaya Place, Abbey Road
+2026-08-16
+2
+Vinyl_Record 29.99 4
+Turntable_Needle 18.5 2
+
+
+Steve Rogers
+200 Brooklyn Ave, New York
+2026-08-18
+1
+Vibranium_Shield_Replica 299.99 1
+
+
+Natasha Romanoff
+300 Spy Way, Moscow
+2026-08-19
+2
+Grappling_Hook 45 1
+Black_Suit 120 2
+
+
+Clark Kent
+344 Clinton St, Metropolis
+2026-08-21
+2
+Reading_Glasses 25.5 1
+Typewriter_Ribbon 12 3
+
+
+Diana Prince
+500 Themyscira Island, Paradise
+2026-08-22
+1
+Lasso_Rope 55 1
+
+
+Barry Allen
+600 Speed Force Road, Central City
+2026-08-23
+2
+Running_Shoes 150 1
+Energy_Bars 2.5 10
+
+

@@ -1,0 +1,5 @@
+it will show error squigglies, but ignore those, it will still compile 
+
+g++ -std=c++23 -fmodules-ts -c foo.cppm
+g++ -std=c++23 -fmodules-ts use.cpp foo.o -o myprogram
+.\myprogram.exe

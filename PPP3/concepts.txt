@@ -1,0 +1,19 @@
+#include <concepts>
+
+// A definition: An "Element" must be able to be copied and destroyed safely. 
+**Use this to be able to use Element in your files**
+
+template<typename T>
+concept Element = std::copyable<T> && std::destructible<T>;
+
+
+
+#include <concepts>
+#include <cstddef>
+
+template<typename A>
+concept Allocator = requires(A a, std::size_t n, typename A::value_type* p) {
+    typename A::value_type;                                     // Must define a value_type
+    { a.allocate(n) } -> std::same_as<typename A::value_type*>; // allocate() must return a pointer
+    { a.deallocate(p, n) } -> std::same_as<void>;               // deallocate() must return void
+};

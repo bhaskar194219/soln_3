@@ -1,0 +1,293 @@
+/*
+Find a reliable source of STL documentation and list every standardlibrary
+algorithm.
+
+*/
+/*
+not .cpp since this is mostly factual work, hence .txt
+
+using cppreference
+*/
+
+Non-modifying sequence operations
+
+#include <algorithm>
+Batch operations
+1. for_each
+2. ranges::for_each
+3. for_each_n
+4. ranges::for_each_n
+
+#include <algorithm>
+Search operations
+5. all_of
+6. any_of
+7. none_of
+8. ranges::all_of
+9. ranges::any_of
+10. ranges::none_of
+11. ranges::contains
+12. ranges::contains_subrange
+13. find
+14. find_if
+15. find_if_not
+16. ranges::find
+17. ranges::find_if
+18. ranges::find_if_not
+19. ranges::find_last
+20. ranges::find_last_if
+21. ranges::find_last_if_not
+22. find_end
+23. ranges::find_end
+24. find_first_of
+25. ranges::find_first_of
+26. adjacent_find
+27. ranges::adjacent_find
+28. count
+29. count_if
+30. ranges::count
+31. ranges::count_if
+32. mismatch
+33. ranges::mismatch
+34. equal
+35. ranges::equal
+36. search
+37. std::search
+38. search_n
+39. ranges::search_n
+40. ranges::starts_with
+41. ranges::ends_with
+
+#include <algorithm>
+Fold operations
+42. ranges::fold_left
+43. ranges::fold_left_first
+44. ranges::fold_right
+45. ranges::fold_right_last
+46. ranges::fold_left_with_iter
+47. ranges::fold_left_first_with_iter
+
+Modifying sequence operations
+
+#include <algorithm>
+Copy operations
+48. copy 
+49. copy_if
+50. ranges::copy
+51. ranges::copy_if
+52. copy_n
+53. ranges::copy_n
+54. copy_backward
+55. ranges::copy_backward
+56. move
+57. ranges::move
+58. move_backward
+59. ranges::move_backward
+
+#include <algorithm>
+#include <utility>
+#include <string_view>
+Swap operations
+60. swap 
+61. swap_ranges
+62. ranges::swap_ranges
+63. iter_swap
+
+#include <algorithm>
+Transformation operations
+64. transform 
+65. ranges::transform
+66. replace
+67. replace_if
+68. ranges::replace
+69. ranges::replace_if
+70. replace_copy
+71. replace_copy_if
+72. ranges::replace_copy
+73. ranges::replace_copy_if
+
+#include <algorithm>
+Generation operations
+74. fill 
+75. ranges::fill 
+76. fill_n 
+77. ranges::fill_n
+78. generate 
+79. ranges::generate
+80. generate_n
+81. ranges::generate_n
+
+#include <algorithm>
+Removing operations
+82. remove 
+83. remove_if 
+84. ranges::remove
+85. ranges::remove_if
+86. remove_copy
+87. remove_copy_if
+88. ranges::remove_copy
+89. ranges::remove_copy_if
+90. unique
+91. ranges::unique
+92. unique_copy
+93. ranges::unique_copy
+
+#include <algorithm>
+Order-changing operations
+94. reverse
+95. ranges::reverse
+96. reverse_copy
+97. ranges::reverse_copy
+98. rotate 
+99. ranges::rotate
+100. shift_left
+101. shift_right
+102. ranges::shift_left
+103. ranges::shift_right
+104. random_shuffle
+105. shuffle 
+106. ranges::shuffle
+
+#include <algorithm>
+Sampling operations
+107. sample
+108. ranges::sample
+
+#include <algorithm>
+Sorting operations
+109. sort
+110. ranges::sort
+111. stable_sort
+112. ranges::stable_sort
+113. partial_sort
+114. ranges::partial_sort
+115. partial_sort_copy
+116. ranges::partial_sort_copy
+117. is_sorted
+118. ranges::is_sorted
+119. is_sorted_until
+120. ranges::is_sorted_until
+121. nth_element
+122. ranges::nth_element
+
+#include <algorithm>
+Binary search operations (on sorted ranges)
+123. lower_bound
+124. ranges::lower_bound
+125. upper_bound
+126. ranges::upper_bound
+127. binary_search
+128. ranges::binary_search
+129. equal_range
+130. ranges::equal_range
+
+#include <algorithm>
+Set operations (on sorted ranges)
+131. merge
+132. ranges::merge
+133. inplace_merge
+134. ranges::inplace_merge
+135. includes
+136. ranges::includes
+137. set_union
+138. ranges::set_union
+139. set_intersection
+140. ranges::set_intersection
+141. set_difference
+142. ranges::set_difference
+143. set_symmetric_difference
+144. ranges::set_symmetric_difference
+
+#include <algorithm>
+Heap operations
+145. push_heap
+146. ranges::push_heap
+147. pop_heap
+148. ranges::pop_heap
+149. make_heap
+150. ranges::make_heap
+151. sort_heap
+152. ranges::sort_heap
+153. is_heap
+154. ranges::is_heap
+155. is_heap_until
+156. ranges::is_heap_until
+
+#include <algorithm>
+Minimum/maximum operations
+157. max
+158. ranges::max
+159. max_element
+160. ranges::max_element
+161. min
+162. ranges::min
+163. min_element
+164. ranges::min_element
+165. minmax
+166. ranges::minmax
+167. minmax_element
+168. ranges::minmax_element
+169. clamp
+170. ranges::clamp
+171. lexicographical_compare
+172. ranges::lexicographical_compare
+173. lexicographical_compare_three_way
+
+#include <algorithm>
+Permutation operations
+174. is_permutation
+175. ranges::is_permutation
+176. next_permutation
+177. ranges::next_permutation
+178. prev_permutation
+179. ranges::prev_permutation
+
+#include <numeric>
+Numeric operations
+180. iota
+181. ranges::iota
+182. accumulate
+183. inner_product
+184. adjacent_difference
+185. partial_sum
+186. reduce
+187. transform_reduce
+188. inclusive_scan
+189. exclusive_scan
+190. transform_inclusive_scan
+191. transform_exclusive_scan
+192. gcd
+193. lcm
+194. midpoint
+195. lerp
+
+#include <memory>
+Uninitialized memory operations
+196. uninitialized_copy
+197. ranges::uninitialized_copy
+198. uninitialized_copy_n
+199. ranges::uninitialized_copy_n
+200. uninitialized_fill
+201. ranges::uninitialized_fill
+202. uninitialized_fill_n
+203. ranges::uninitialized_fill_n
+204. uninitialized_move
+205. ranges::uninitialized_move
+206. uninitialized_move_n
+207. ranges::uninitialized_move_n
+208. uninitialized_default_construct
+209. ranges::uninitialized_default_construct
+210. uninitialized_default_construct_n
+211. ranges::uninitialized_default_construct_n
+212. uninitialized_value_construct
+213. ranges::uninitialized_value_construct
+214. uninitialized_value_construct_n
+215. ranges::uninitialized_value_construct_n
+216. destroy
+217. ranges::destroy
+218. destroy_at
+219. ranges::destroy_at
+220. destroy_n
+221. ranges::destroy_n
+222. construct_at
+223. ranges::construct_at

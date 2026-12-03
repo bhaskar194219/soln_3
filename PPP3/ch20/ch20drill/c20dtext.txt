@@ -1,0 +1,6 @@
+answer 42 999.0
+question 999 42.0
+car 9 12.0
+book 1 21.0
+zip 3 16.21
+house 212 73.1

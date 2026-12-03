@@ -1,0 +1,68 @@
+Alice Smith
+100 Apple Road, Springfield
+2026-08-01
+2
+Mechanical_Keyboard 89.99 1
+Wireless_Mouse 45.5 2
+
+
+Evan Wright
+500 Elderberry Lane, Hill Valley
+2026-08-05
+2
+USB_Cable 9.99 3
+Power_Bank 49.99 1
+
+
+Hannah Abbott
+800 Hazelnut Ave, Hogsmeade
+2026-08-08
+1
+Ink_Cartridge 30 2
+
+
+Kevin Bacon
+1100 Kiwi Street, Tremors
+2026-08-11
+1
+Bluetooth_Speaker 60 1
+
+
+Laura Croft
+1200 Lemon Blvd, Tomb Raider
+2026-08-12
+2
+Graphics_Card 450 1
+Thermal_Paste 8.99 2
+
+
+Mike Tyson
+1300 Mango Drive, Punch Out
+2026-08-13
+1
+Boxing_Gloves 85 2
+
+
+Nina Simone
+1400 Nectarine Ave, Jazzville
+2026-08-14
+2
+Sheet_Music 15 3
+Metronome 25 1
+
+
+Oscar Isaac
+1500 Orange Court, Dune
+2026-08-15
+1
+Ergonomic_Mouse 55 1
+
+
+Penny Lane
+1600 Papaya Place, Abbey Road
+2026-08-16
+2
+Vinyl_Record 29.99 4
+Turntable_Needle 18.5 2
+
+
